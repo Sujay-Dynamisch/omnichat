@@ -6,7 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:omnichat/omnichat.dart';
+import 'package:omnichat_ui/omnichat_ui.dart';
 
 /// A mock client that answers every request with [sse] as an event stream.
 http.Client sseClient(

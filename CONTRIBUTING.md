@@ -5,8 +5,8 @@ Thanks for helping. Bug reports, docs fixes, new providers and new styles are al
 ## Set up
 
 ```bash
-git clone https://github.com/Sujay-Dynamisch/omnichat.git
-cd omnichat
+git clone https://github.com/Sujay-Dynamisch/omnichat_ui.git
+cd omnichat_ui
 flutter pub get
 cd example && flutter run   # uses DemoProvider, no API key needed
 ```

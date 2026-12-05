@@ -50,7 +50,7 @@ class OmniChatStyle {
 
   /// Inter, bundled with the package. Used by every preset except
   /// [OmniChatStyle.fromTheme], which keeps your app's font.
-  static const defaultFontFamily = 'packages/omnichat/Inter';
+  static const defaultFontFamily = 'packages/omnichat_ui/Inter';
 
   /// Bright and airy with a green accent, floating round controls and a
   /// softly elevated input bar.

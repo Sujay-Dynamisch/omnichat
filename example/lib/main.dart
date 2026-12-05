@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:omnichat/omnichat.dart';
+import 'package:omnichat_ui/omnichat_ui.dart';
 
 /// Run with a real model:
 ///   flutter run --dart-define=OPENAI_API_KEY=sk-...

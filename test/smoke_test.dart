@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:omnichat/omnichat.dart';
+import 'package:omnichat_ui/omnichat_ui.dart';
 
 void main() {
   testWidgets('every interaction runs without framework errors', (

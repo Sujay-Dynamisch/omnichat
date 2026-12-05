@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat/main/doc/logo.png" alt="OmniChat logo" width="96">
+<img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat_ui/main/doc/logo.png" alt="OmniChat logo" width="96">
 
 <h1>OmniChat</h1>
 
@@ -8,22 +8,22 @@
 Streaming replies, saved chats, photos and files, any model, any look.</p>
 
 <p>
-<a href="https://pub.dev/packages/omnichat"><img src="https://img.shields.io/pub/v/omnichat?style=flat-square&logo=dart&logoColor=white&label=pub&color=16A34A" alt="pub version"></a>
-<a href="https://pub.dev/packages/omnichat/score"><img src="https://img.shields.io/pub/points/omnichat?style=flat-square&color=16A34A" alt="pub points"></a>
-<a href="https://github.com/Sujay-Dynamisch/omnichat/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Sujay-Dynamisch/omnichat/ci.yml?branch=main&style=flat-square&label=tests" alt="tests"></a>
-<a href="https://github.com/Sujay-Dynamisch/omnichat/stargazers"><img src="https://img.shields.io/github/stars/Sujay-Dynamisch/omnichat?style=flat-square&color=16A34A" alt="GitHub stars"></a>
+<a href="https://pub.dev/packages/omnichat_ui"><img src="https://img.shields.io/pub/v/omnichat_ui?style=flat-square&logo=dart&logoColor=white&label=pub&color=16A34A" alt="pub version"></a>
+<a href="https://pub.dev/packages/omnichat_ui/score"><img src="https://img.shields.io/pub/points/omnichat_ui?style=flat-square&color=16A34A" alt="pub points"></a>
+<a href="https://github.com/Sujay-Dynamisch/omnichat_ui/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Sujay-Dynamisch/omnichat_ui/ci.yml?branch=main&style=flat-square&label=tests" alt="tests"></a>
+<a href="https://github.com/Sujay-Dynamisch/omnichat_ui/stargazers"><img src="https://img.shields.io/github/stars/Sujay-Dynamisch/omnichat_ui?style=flat-square&color=16A34A" alt="GitHub stars"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-16A34A?style=flat-square" alt="MIT license"></a>
 </p>
 
 <p>
-<a href="https://sujay-dynamisch.github.io/omnichat/"><b>Live demo</b></a> ·
+<a href="https://sujay-dynamisch.github.io/omnichat_ui/"><b>Live demo</b></a> ·
 <a href="#-quick-start"><b>Quick start</b></a> ·
 <a href="#-make-it-yours"><b>Customize</b></a> ·
-<a href="https://pub.dev/documentation/omnichat/latest/"><b>API docs</b></a> ·
-<a href="https://github.com/Sujay-Dynamisch/omnichat/issues/new/choose"><b>Report a bug</b></a>
+<a href="https://pub.dev/documentation/omnichat_ui/latest/"><b>API docs</b></a> ·
+<a href="https://github.com/Sujay-Dynamisch/omnichat_ui/issues/new/choose"><b>Report a bug</b></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat/main/doc/hero.png" alt="OmniChat on three phones: the home screen, a chat with a table and code, and the dark Midnight style" width="100%">
+<img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat_ui/main/doc/hero.png" alt="OmniChat on three phones: the home screen, a chat with a table and code, and the dark Midnight style" width="100%">
 
 </div>
 
@@ -87,14 +87,14 @@ A ready-made Cloudflare Worker proxy keeps your API key on the server, not in yo
 **1. Install**
 
 ```bash
-flutter pub add omnichat
+flutter pub add omnichat_ui
 ```
 
 **2. Add the widget.** `DemoProvider` streams sample replies, so you can try the UI without an API key:
 
 ```dart
 import 'package:flutter/material.dart';
-import 'package:omnichat/omnichat.dart';
+import 'package:omnichat_ui/omnichat_ui.dart';
 
 void main() => runApp(MaterialApp(
       home: OmniChat(
@@ -111,7 +111,7 @@ OmniChat(provider: OpenAIProvider(apiKey: key));
 ```
 
 > [!TIP]
-> Try it in your browser first: **[open the live demo](https://sujay-dynamisch.github.io/omnichat/)**.
+> Try it in your browser first: **[open the live demo](https://sujay-dynamisch.github.io/omnichat_ui/)**.
 
 <br>
 
@@ -119,14 +119,14 @@ OmniChat(provider: OpenAIProvider(apiKey: key));
 
 <table>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat/main/doc/screens/emerald_home.png" width="220" alt="Home screen with greeting and suggestions"><br><sub><b>Home</b>: greeting and suggestions</sub></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat/main/doc/screens/emerald_menu.png" width="220" alt="The plus menu with Camera, Photos and Files"><br><sub><b>+ menu</b>: camera, photos, files</sub></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat/main/doc/screens/emerald_file.png" width="220" alt="A PDF attached to a message and its summary"><br><sub><b>Files</b>: ask about a PDF</sub></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat/main/doc/screens/emerald_drawer.png" width="220" alt="Chat history drawer"><br><sub><b>History</b>: search, rename, delete</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat_ui/main/doc/screens/emerald_home.png" width="220" alt="Home screen with greeting and suggestions"><br><sub><b>Home</b>: greeting and suggestions</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat_ui/main/doc/screens/emerald_menu.png" width="220" alt="The plus menu with Camera, Photos and Files"><br><sub><b>+ menu</b>: camera, photos, files</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat_ui/main/doc/screens/emerald_file.png" width="220" alt="A PDF attached to a message and its summary"><br><sub><b>Files</b>: ask about a PDF</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat_ui/main/doc/screens/emerald_drawer.png" width="220" alt="Chat history drawer"><br><sub><b>History</b>: search, rename, delete</sub></td>
 </tr>
 </table>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat/main/doc/screens/desktop.png" width="100%" alt="OmniChat on a wide screen with the chat list always visible"><br><sub>On tablets, desktop and web, the chat list stays open beside the chat.</sub></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat_ui/main/doc/screens/desktop.png" width="100%" alt="OmniChat on a wide screen with the chat list always visible"><br><sub>On tablets, desktop and web, the chat list stays open beside the chat.</sub></p>
 
 <br>
 
@@ -209,11 +209,11 @@ OmniChat(
 
 <table>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat/main/doc/screens/emerald_chat.png" width="170" alt="Emerald style"><br><code>emerald()</code></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat/main/doc/screens/midnight_chat.png" width="170" alt="Midnight style"><br><code>midnight()</code></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat/main/doc/screens/aurora_chat.png" width="170" alt="Aurora style"><br><code>aurora()</code></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat/main/doc/screens/bubbles_chat.png" width="170" alt="Bubbles style"><br><code>bubbles()</code></td>
-<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat/main/doc/screens/minimal_chat.png" width="170" alt="Minimal style"><br><code>minimal()</code></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat_ui/main/doc/screens/emerald_chat.png" width="170" alt="Emerald style"><br><code>emerald()</code></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat_ui/main/doc/screens/midnight_chat.png" width="170" alt="Midnight style"><br><code>midnight()</code></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat_ui/main/doc/screens/aurora_chat.png" width="170" alt="Aurora style"><br><code>aurora()</code></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat_ui/main/doc/screens/bubbles_chat.png" width="170" alt="Bubbles style"><br><code>bubbles()</code></td>
+<td align="center"><img src="https://raw.githubusercontent.com/Sujay-Dynamisch/omnichat_ui/main/doc/screens/minimal_chat.png" width="170" alt="Minimal style"><br><code>minimal()</code></td>
 </tr>
 </table>
 
@@ -386,7 +386,7 @@ Use <code>messageBuilder</code> to render any message your way. Built-in support
 - [ ] Images generated by the model
 - [ ] Translations of the built-in labels
 
-Have an idea? [Open a feature request](https://github.com/Sujay-Dynamisch/omnichat/issues/new?template=feature_request.yml).
+Have an idea? [Open a feature request](https://github.com/Sujay-Dynamisch/omnichat_ui/issues/new?template=feature_request.yml).
 
 <br>
 
@@ -396,8 +396,8 @@ Contributions are welcome, from typo fixes to new providers. Read the [contribut
 
 If OmniChat saves you time, **a ⭐ on GitHub** helps other Flutter developers find it.
 
-<a href="https://star-history.com/#Sujay-Dynamisch/omnichat&Date">
-  <img src="https://api.star-history.com/svg?repos=Sujay-Dynamisch/omnichat&type=Date" alt="Star history chart" width="600">
+<a href="https://star-history.com/#Sujay-Dynamisch/omnichat_ui&Date">
+  <img src="https://api.star-history.com/svg?repos=Sujay-Dynamisch/omnichat_ui&type=Date" alt="Star history chart" width="600">
 </a>
 
 ## 📄 License

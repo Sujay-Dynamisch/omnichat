@@ -15,7 +15,7 @@ class OmniLogo extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Image.asset(
     'assets/omnichat_logo.png',
-    package: 'omnichat',
+    package: 'omnichat_ui',
     width: size,
     height: size,
     color: color,

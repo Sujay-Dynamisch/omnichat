@@ -1,7 +1,7 @@
-name: omnichat
+name: omnichat_ui
 description: A complete AI chat app in one Flutter widget. Streaming, saved conversations, any provider (OpenAI, Anthropic, Gemini, Ollama), and fully customizable styles.
 version: 0.1.0
-repository: https://github.com/Sujay-Dynamisch/omnichat
+repository: https://github.com/Sujay-Dynamisch/omnichat_ui
 topics:
   - ai
   - chat
