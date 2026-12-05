@@ -1,0 +1,16 @@
+# Keep the published package small: README images load from GitHub.
+doc/
+.github/
+CONTRIBUTING.md
+CODE_OF_CONDUCT.md
+SECURITY.md
+
+# Same as .gitignore
+*.iml
+.idea/
+.DS_Store
+/pubspec.lock
+.dart_tool/
+.flutter-plugins-dependencies
+/build/
+/coverage/
